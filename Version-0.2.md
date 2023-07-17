@@ -1,5 +1,3 @@
-# Version 0.2
-
 ## Add : 
 - //cancelveto command
 - cancelVeto() method for other plugins
