@@ -1,5 +1,3 @@
-# Version 0.1
-
 - //startveto command
 - $plugin->startVetoRemote(string);
 - List UI + Minimized button
