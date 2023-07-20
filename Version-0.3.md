@@ -12,7 +12,7 @@
 - Random ban/pick button
 - New callback for other plugins to return the result of the veto (Json)
 
-## Exemples : 
+## Examples : 
 ![Veto settings](https://i.ibb.co/nnC378S/veto-Param.png)
 
 ![Veto list](https://i.ibb.co/kJ1xdjy/vetoList.png)
