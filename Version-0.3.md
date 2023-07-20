@@ -13,6 +13,6 @@
 - New callback for other plugins to return the result of the veto (Json)
 
 ## Exemples : 
-![Veto settings](https://ibb.co/gPVvSFC)
+![Veto settings](https://i.ibb.co/nnC378S/veto-Param.png)
 
-![Veto list](https://ibb.co/42d7Qzf)
+![Veto list](https://i.ibb.co/kJ1xdjy/vetoList.png)
