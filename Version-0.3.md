@@ -11,3 +11,8 @@
 - Display wich team ban/pick
 - Random ban/pick button
 - New callback for other plugins to return the result of the veto (Json)
+
+## Exemples : 
+![Veto settings](https://ibb.co/gPVvSFC)
+
+![Veto list](https://ibb.co/42d7Qzf)
