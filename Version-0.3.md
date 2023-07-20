@@ -1,7 +1,7 @@
 ## Fixes : 
 - Change list default position (-75,70)
 - Change list default style (BgWindow2)
-- Check if veto is already started befor a new veto
+- Check if veto is already started before a new veto
 
 ## Add : 
 - New settings (list size and style, allow logs, allow non-admin to start the veto)
