@@ -6,4 +6,5 @@
 ## Add/Changes : 
 - Add gauge for vote+countdown mode
 - Display pick order
+- Add errors messages for Debug
 
