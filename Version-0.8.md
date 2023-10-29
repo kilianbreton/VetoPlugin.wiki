@@ -1,5 +1,5 @@
 ## Fixes : 
-- Fix Countdown vs Reduced Countdown bug
+- Countdown vs Reduced Countdown bug
 - In basic mode, UI bug when a player ban/pick a map 
 
 
